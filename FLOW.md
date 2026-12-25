@@ -255,4 +255,4 @@ If a matching record exists, its description and verification requirements are d
 - Education contributes to the weighted score as a soft signal. The rule engine also reports whether the education level is listed in the dataset, but does not make an official eligibility decision.
 - The current profile builder sets `work_styles` to an empty list. Therefore, the work-style category contributes no matching points in the current application flow.
 - The recommendations page exposes excluded fields, maximum per field, minimum score and shortlist size. Other CSP constraints are supported by the module but are not currently exposed in that page's controls.
-- The profile settings for roadmap reminders and profile sharing are visual toggles only; the current code does not connect them to email or sharing services.
+- The profile settings for roadmap reminders and profile sharing are visual toggles only; the current code does not connect them to email or sharing services. 
