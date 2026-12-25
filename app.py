@@ -82,9 +82,47 @@ st.markdown(f"<style>:root{{{tokens}}}</style>", unsafe_allow_html=True)
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap');
 html, body, .stApp, h1, h2, h3, p, label, button, input, textarea {font-family:'Manrope',sans-serif}
-.stApp {background:radial-gradient(at 10% 0%,#7c5cff38,transparent 45%),radial-gradient(at 95% 25%,#22c3ee2e,transparent 40%),radial-gradient(at 60% 100%,#ff5caa26,transparent 45%),var(--bg);background-attachment:fixed}
+.stApp {
+    background:
+        radial-gradient(ellipse at 8% 8%,#7c5cff42,transparent 38%),
+        radial-gradient(ellipse at 92% 18%,#22c3ee35,transparent 34%),
+        radial-gradient(ellipse at 78% 88%,#ff5caa2b,transparent 38%),
+        radial-gradient(ellipse at 38% 58%,#8b5cf615,transparent 42%),
+        var(--bg);
+    background-attachment:fixed;
+    overflow-x:hidden;
+}
+/* Soft ambient shapes add depth without competing with page content. */
+.stApp::before {
+    content:"";
+    position:fixed;
+    z-index:0;
+    pointer-events:none;
+    width: min(48vw, 620px);
+    height: min(48vw, 620px);
+    top: 12%;
+    right: -13%;
+    border-radius: 42% 58% 63% 37% / 43% 42% 58% 57%;
+    background:linear-gradient(135deg,#7c5cff22,#22c3ee18 48%,#ec489918);
+    border:1px solid #ffffff0c;
+    filter:blur(2px);
+    animation:ambientFloat 18s ease-in-out infinite alternate;
+}
+.stApp::after {
+    content:"";
+    position:fixed;
+    z-index:0;
+    pointer-events:none;
+    inset:0;
+    opacity:.20;
+    background-image:radial-gradient(#b9b4ff 1px,transparent 1.4px);
+    background-size:25px 25px;
+    mask-image:linear-gradient(115deg,transparent 8%,#000 48%,transparent 88%);
+    -webkit-mask-image:linear-gradient(115deg,transparent 8%,#000 48%,transparent 88%);
+}
+.stApp [data-testid="stAppViewContainer"], .stApp [data-testid="stSidebar"], header[data-testid="stHeader"] {position:relative;z-index:1}
 header[data-testid="stHeader"] {background:transparent}
-.block-container {max-width:1100px;padding-top:3.5rem}
+.block-container {max-width:1100px;padding-top:3.5rem;position:relative;z-index:1}
 h1,h2,h3 {letter-spacing:-.025em}
 .card, [data-testid="stSidebar"], [data-testid="stForm"], [data-testid="stExpander"] {background:var(--glass)!important;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--edge)!important}
 .card {border-radius:26px;padding:22px;box-shadow:inset 0 1px 0 var(--edge),0 10px 30px #1a10501a;animation:pop .7s cubic-bezier(.22,1.4,.36,1) backwards;transition:translate .45s cubic-bezier(.22,1.6,.36,1),scale .45s cubic-bezier(.22,1.6,.36,1)}
@@ -115,17 +153,31 @@ h1,h2,h3 {letter-spacing:-.025em}
 @keyframes morph {0%,100% {border-radius:50%} 33% {border-radius:42% 58% 55% 45%} 66% {border-radius:57% 43% 44% 56%}}
 @keyframes breathe {50% {scale:1.08}}
 @keyframes pop {from {opacity:0;translate:0 24px;scale:.94}}
+@keyframes ambientFloat {from {transform:translate3d(0,-2%,0) rotate(-8deg)} to {transform:translate3d(-8%,7%,0) rotate(10deg)}}
 @media (prefers-reduced-motion:reduce) {* {animation:none!important;transition:none!important}}
-.brand,.user {display:flex;align-items:center;gap:12px}
-.brand {margin-bottom:8px}.brand b {font-size:1.15rem;display:block}.brand small,.user small {color:var(--muted);display:block}
-.logo,.avatar {width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:14px;color:#fff;font-weight:800;background:linear-gradient(135deg,#22c3ee,#6366f1 50%,#d946ef);box-shadow:0 6px 20px #7c5cff66}
-.group {color:var(--muted);font-size:.8rem;font-weight:700;margin:14px 0 2px 12px}
-[class*="st-key-nav_"] button {justify-content:flex-start;min-height:44px;padding:8px 14px;border-radius:14px;border:1px solid transparent}
-[class*="st-key-nav_"] button > div {justify-content:flex-start;width:100%}
-[class*="st-key-nav_"] button[kind="tertiary"]:hover {background:var(--glass);border-color:var(--edge);transform:translateX(4px)}
-[class*="st-key-nav_"] button[kind="primary"] {background:linear-gradient(100deg,#6366f1,#8b5cf6 60%,#c04ae8);color:#fff;box-shadow:inset 0 1px 0 #ffffff55,0 8px 22px #7c5cff55}
-.user {margin-top:24px;padding:14px;border-radius:20px;background:var(--glass);border:1px solid var(--edge)}
-.avatar {border-radius:50%;width:40px;height:40px}
+/* Sidebar: compact product-style navigation */
+[data-testid="stSidebar"] > div:first-child {padding-top:1.35rem}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap:.45rem}
+.brand {display:flex;align-items:center;gap:12px;padding:10px 9px 19px;margin-bottom:12px;border-bottom:1px solid var(--edge)}
+.brand b {font-size:1.08rem;letter-spacing:-.035em;display:block}
+.brand small,.user small {color:var(--muted);display:block;font-size:.76rem;margin-top:2px}
+.logo,.avatar {width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:15px;color:#fff;font-weight:800;background:linear-gradient(135deg,#22c3ee,#6366f1 50%,#d946ef);box-shadow:0 7px 22px #7c5cff66}
+.group {color:var(--muted);font-size:.69rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:17px 0 5px 10px;opacity:.82}
+[data-testid="stSidebar"] [class*="st-key-nav_"] {margin:1px 0}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button {display:flex;justify-content:flex-start;align-items:center;min-height:45px;padding:8px 13px;border-radius:13px;border:1px solid transparent;background:transparent;transition:background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button > div {justify-content:flex-start;width:100%;gap:11px}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button p {font-size:.88rem;font-weight:550}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="tertiary"] {color:var(--muted)}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="tertiary"]:hover {background:var(--glass);border-color:var(--edge);color:inherit;transform:translateX(3px)}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] {background:linear-gradient(105deg,#6256dc 0%,#8558e8 62%,#b64cdb 100%);color:#fff;border-color:#ffffff22;box-shadow:inset 0 1px 0 #ffffff44,0 7px 20px #7654df42}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] p {color:#fff;font-weight:700}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"]:before {content:"";width:3px;height:19px;border-radius:9px;background:#fff;position:absolute;left:0;opacity:.9}
+.user {display:flex;align-items:center;gap:11px;margin-top:23px;padding:13px;border-radius:17px;background:linear-gradient(135deg,var(--glass),rgba(124,92,255,.10));border:1px solid var(--edge);box-shadow:inset 0 1px 0 #ffffff12}
+.user b {font-size:.86rem;display:block;max-width:175px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.avatar {border-radius:13px;width:39px;height:39px;font-size:.95rem}
+@media (max-width: 700px) {
+  [data-testid="stSidebar"] [class*="st-key-nav_"] button {min-height:43px}
+}
 </style>""", unsafe_allow_html=True)
 
 
@@ -194,19 +246,35 @@ def get_shortlist(profile=None, constraints=None, size=5):
     return solve_career_csp(ranked, constraints=constraints or {}, shortlist_size=size)
 
 
-def career_cards(results):
+def career_evidence(item, profile=None):
+    """Build transparent evidence from the profile and the career knowledge base."""
+    profile = profile or current_profile()
+    career = get_career_record(item)
+    matched_skill_ids = item.get("matched_skills", [])
+    matched_skills = [SKILL_ID_TO_NAME.get(skill, skill) for skill in matched_skill_ids]
+    matched_subjects = item.get("matched_subjects", [])
+    career_interests = set(career.get("interests", []))
+    matched_interests = sorted(career_interests.intersection(profile.get("interests", [])))
+    return matched_skills, matched_subjects, matched_interests
+
+
+def career_cards(results, profile=None):
     if not results:
         st.info("Complete the career assessment to generate recommendations from your answers.")
         return
     cards = []
     for item in results:
         score = max(0, min(100, round(item.get("match_score", 0))))
-        matched_names = [SKILL_ID_TO_NAME.get(skill, skill) for skill in item.get("matched_skills", [])]
+        matched_skills, matched_subjects, matched_interests = career_evidence(item, profile)
+        evidence_count = len(matched_skills) + len(matched_subjects) + len(matched_interests)
+        evidence_label = f"{evidence_count} profile matches identified" if evidence_count else "Limited direct matches recorded"
         cards.append(
             f'<div class="ring" style="--v:{score}"><b>{score}%</b></div>'
             f'<h3>{escape(item.get("career_name", "Career"))}</h3>'
             f'<p>{escape(item.get("description", ""))}</p>'
-            f'<p>{escape(item.get("field", ""))}</p>{tags(matched_names[:5])}'
+            f'<p>{escape(item.get("field", ""))}</p>'
+            f'<span class="tag">{escape(evidence_label)}</span>'
+            f'{tags(matched_skills[:3])}'
         )
     grid(cards)
 
@@ -231,6 +299,30 @@ def show_rule_evaluation(recommendation, profile):
     with st.expander("Rule evaluation limitations"):
         for limitation in result["limitations"]:
             st.write(f"- {limitation}")
+
+
+def show_match_evidence(recommendation, profile):
+    """Show the profile evidence behind a recommendation without inventing scores."""
+    matched_skills, matched_subjects, matched_interests = career_evidence(recommendation, profile)
+    career = get_career_record(recommendation)
+    st.markdown("#### Evidence from your assessment")
+    col1, col2, col3 = st.columns(3)
+    with col1:
+        st.metric("Matched skills", len(matched_skills))
+        st.write(", ".join(matched_skills) if matched_skills else "No direct skill matches recorded")
+    with col2:
+        st.metric("Matched subjects", len(matched_subjects))
+        st.write(", ".join(matched_subjects) if matched_subjects else "No direct subject matches recorded")
+    with col3:
+        st.metric("Matched interests", len(matched_interests))
+        st.write(", ".join(matched_interests) if matched_interests else "No direct interest matches recorded")
+    if career:
+        required_skills = [SKILL_ID_TO_NAME.get(skill, skill) for skill in career.get("required_skills", [])]
+        gaps = [skill for skill in required_skills if skill not in matched_skills]
+        if gaps:
+            st.caption("Potential skills to develop: " + ", ".join(gaps))
+        else:
+            st.caption("The current knowledge base shows no additional listed skill gaps for this career.")
 
 
 def resources_for_step(skill_id, career):
@@ -291,9 +383,10 @@ def dashboard():
     with c:
         button("Open roadmap", "Career Roadmap")
     st.subheader("Recommended careers")
-    career_cards(ranked[:3])
+    career_cards(ranked[:3], profile)
     if best:
         st.subheader("Why this career matched")
+        show_match_evidence(best, profile)
         show_rule_evaluation(best, profile)
 
 
@@ -349,9 +442,30 @@ def recommendations():
     st.caption(f"CSP status: {result['status'].replace('_', ' ').title()} · {result['returned_count']} of {shortlist_size} requested careers selected")
     if result["status"] != "satisfied":
         st.warning(result["message"])
-    career_cards(result["selected_careers"])
+    else:
+        st.success("The shortlist satisfies the active constraints.")
 
-    if result["selected_careers"]:
+    selected_careers = result["selected_careers"]
+    if selected_careers:
+        field_counts = {}
+        for item in selected_careers:
+            field_name = item.get("field", "Other")
+            field_counts[field_name] = field_counts.get(field_name, 0) + 1
+        metric_cols = st.columns(3)
+        metric_cols[0].metric("Careers selected", len(selected_careers))
+        metric_cols[1].metric("Different fields", len(field_counts))
+        metric_cols[2].metric("Maximum per field", max(field_counts.values()))
+        with st.expander("How the CSP shortlist was formed", expanded=False):
+            st.write("The recommendation engine first ranks careers by profile match. The CSP then selects a shortlist while applying the constraints below.")
+            st.write("**Excluded fields:**", ", ".join(excluded_fields) if excluded_fields else "None")
+            st.write("**Maximum careers per field:**", "No limit" if max_per_field == 0 else max_per_field)
+            st.write("**Minimum match score:**", f"{minimum_score}%")
+            st.write("**Selected careers by field:**")
+            for field_name, count in sorted(field_counts.items()):
+                st.write(f"- {field_name}: {count}")
+    career_cards(selected_careers, profile)
+
+    if selected_careers:
         st.subheader("Compare careers")
         selected = result["selected_careers"]
         options = {item["career_name"]: item for item in selected}
@@ -368,7 +482,7 @@ def recommendations():
                 st.markdown(f"### {escape(name)}")
                 st.metric("Match score", f"{item['match_score']:.1f}%")
                 st.write(item.get("description", ""))
-                st.write("**Matched subjects:**", ", ".join(item.get("matched_subjects", [])) or "None recorded")
+                show_match_evidence(item, profile)
                 st.write("**Skills to develop:**", ", ".join(SKILL_ID_TO_NAME.get(skill, skill) for skill in item.get("skills_to_develop", [])) or "No listed gaps")
                 with st.expander("Explain this match using IF–THEN rules"):
                     show_rule_evaluation(item, profile)
@@ -435,6 +549,11 @@ def roadmap():
     st.markdown(f"### {escape(career['name'])}")
     st.write(career.get("description", ""))
     st.caption(f"Search algorithm: {result.get('search_algorithm', 'A*')} · States explored: {result.get('states_explored', 0)} · Learning steps: {result.get('total_steps', 0)}")
+    with st.expander("How A* builds this roadmap"):
+        st.write("A* searches for a low-cost sequence of skills. It considers the skills you already selected, follows prerequisite relationships, and estimates remaining work with a heuristic.")
+        st.write("**Skills already selected:**", ", ".join(SKILL_ID_TO_NAME.get(skill, skill) for skill in profile.get("skills", [])) or "None selected")
+        st.write("**Target career:**", career.get("name", "Selected career"))
+        st.caption("The roadmap is a suggested learning order based on the current knowledge base; it is not a certification or guaranteed qualification plan.")
     if result["status"] == "already_complete":
         st.success(result["message"])
     elif result["status"] != "success":
@@ -528,7 +647,12 @@ GROUPS = {
 }
 
 with st.sidebar:
-    html('<div class="brand"><div class="logo">CG</div><div><b>CareerGuide AI</b><small>Career planning assistant</small></div></div>')
+    html(
+        '<div class="brand">'
+        '<div class="logo">CG</div>'
+        '<div><b>CareerGuide AI</b><small>Your career companion</small></div>'
+        '</div>'
+    )
     for group, pages in GROUPS.items():
         html(f'<div class="group">{group}</div>')
         for page_name in pages:
@@ -542,9 +666,10 @@ with st.sidebar:
                 width="stretch",
             )
     display_name = ss.profile.get("name") or "Guest student"
+    account_status = "Assessment complete" if ss.assessment else "Assessment not finished"
     html(
         f'<div class="user"><div class="avatar">{escape(display_name[0].upper())}</div>'
-        f'<div><b>{escape(display_name)}</b><small>{"Assessment complete" if ss.assessment else "Assessment not finished"}</small></div></div>'
+        f'<div><b>{escape(display_name)}</b><small>{account_status}</small></div></div>'
     )
 
 if not DATA["validation"]["valid"]:
