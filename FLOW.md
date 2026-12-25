@@ -86,14 +86,6 @@ The `current_profile()` function converts the saved answers into the format used
 
 Skill names selected in the interface are converted into skill IDs using `SKILL_NAME_TO_ID`. The current implementation supplies an empty list for `work_styles`, because the current career dataset does not have populated work-style values.
 
-```mermaid
-flowchart TD
-    A[Assessment answers] --> B[Save in Streamlit session state]
-    B --> C[current_profile()]
-    C --> D[Convert selected skill names to IDs]
-    D --> E[Build profile dictionary]
-    E --> F[Pass profile to relevant AI function]
-```
 
 ## 4. Career ranking and CSP shortlisting
 
