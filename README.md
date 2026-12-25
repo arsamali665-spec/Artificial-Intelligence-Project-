@@ -2,189 +2,182 @@
 
 ## 1. Project Overview
 
-Choosing the right career can be difficult for students, especially when they are unsure about their interests, abilities, academic qualifications, and future opportunities.
+The AI-Powered Career Guidance and Personalized Pathway Recommendation System is a student-focused application designed to help intermediate and university students explore suitable career options.
 
-The **AI-Powered Career Guidance and Personalized Pathway Recommendation System** is designed to help intermediate and university students identify suitable career options based on their educational background, skills, interests, and personal preferences.
+The system analyzes a student's interests, skills, academic subjects, education level and preferred working style. Based on this information, it recommends relevant careers and provides guidance about the skills and qualifications required to pursue them.
 
-The system will analyze student information, recommend relevant careers, identify missing skills, and generate personalized learning pathways to help students work towards their selected careers.
+The project covers career opportunities in Pakistan as well as international career pathways.
 
 ## 2. Project Objectives
 
-The main objectives of this project are:
+- Help students identify career options that match their personal profiles.
+- Provide personalized career recommendations.
+- Explain why particular careers are recommended.
+- Identify skills that students need to develop.
+- Suggest learning and qualification pathways.
+- Demonstrate the practical application of Artificial Intelligence techniques.
 
-- Analyze students' academic backgrounds, skills, and interests.
-- Recommend suitable career options based on individual profiles.
-- Evaluate career eligibility using predefined constraints.
-- Identify skill gaps between current abilities and career requirements.
-- Generate personalized learning roadmaps.
-- Allow students to compare different career options.
-- Provide explanations for recommendations and decisions.
+## 3. Main Features
 
-## 3. Target Audience
+- **Career Recommendations:** Matches student profiles with available occupations.
+- **Personalized Matching:** Considers skills, interests, subjects, education and work preferences.
+- **Career Explanations:** Provides understandable reasons behind recommendations.
+- **Career Rules:** Uses IF–THEN rules to identify relevant career options.
+- **Career Constraints:** Allows career recommendations to be filtered using selected conditions.
+- **Skill Pathway Planning:** Identifies a possible sequence for developing the skills required for a career.
+- **Learning Resources:** Provides resources that can help students develop relevant skills.
 
-The system is intended for:
+## 4. Artificial Intelligence Techniques
 
-- Intermediate students planning their higher education.
-- University students exploring career opportunities.
-- Students who want to identify their strengths and skill gaps.
-- Students who need guidance on developing skills for a particular career.
+The project implements four AI approaches:
 
-## 4. Main Features
+### 4.1 Weighted Profile Matching
 
-The planned system will include the following features:
+The recommendation engine compares a student's profile with career requirements using weighted factors:
 
-### Student Profile Management
-Collect educational information, academic performance, skills, interests, and personal preferences.
+| Factor | Weight |
+|---|---:|
+| Skills | 35% |
+| Interests | 30% |
+| Academic Subjects | 20% |
+| Education | 10% |
+| Work Style | 5% |
 
-### Career Recommendation
-Analyze student profiles and recommend suitable career options with explanations.
+The system calculates matching scores to rank career recommendations. Education is treated as a soft matching factor rather than an absolute restriction.
 
-### Career Eligibility Analysis
-Evaluate whether students meet the academic and skill requirements of different careers.
+### 4.2 Constraint Satisfaction Problem (CSP)
 
-### Skill Gap Analysis
-Identify the skills a student currently lacks for a selected career.
+The system uses a backtracking approach to select career recommendations while considering constraints such as:
 
-### Personalized Learning Roadmap
-Generate an ordered learning pathway containing required skills, learning resources, and practical projects.
+- Allowed and excluded career fields.
+- Excluded occupations.
+- Minimum matching score.
+- Maximum recommendations per field.
+- Required career fields.
 
-### Career Comparison
-Allow students to compare career options based on qualifications, required skills, and preparation requirements.
+### 4.3 Rule-Based Expert System
 
-### Progress Tracking
-Allow students to update their skills and learning progress and receive updated recommendations.
+The system uses IF–THEN rules to evaluate student information and identify careers that may be suitable.
 
-## 5. Artificial Intelligence Concepts
+These rules also help explain the reasoning behind career suggestions.
 
-The project will implement the following AI concepts studied in the Introduction to Artificial Intelligence course:
+### 4.4 A* Search Algorithm
 
-| AI Concept | Planned Application |
-|---|---|
-| Intelligent Agents and PEAS | Analyze student profiles and generate career guidance |
-| Constraint Satisfaction Problems (CSP) | Evaluate career requirements and student constraints |
-| A* Search Algorithm | Find suitable learning pathways |
-| Logic and Knowledge Representation | Apply career rules and explain recommendations |
+The A* search algorithm is used for skill pathway planning. It helps identify a sequence of skills that a student may need to acquire to move towards a selected career, while considering skill prerequisites.
 
-Each concept will be implemented as a working component of the system.
+## 5. Technology Stack
 
-## 6. Technology Stack
+- **Programming Language:** Python
+- **Frontend:** Streamlit
+- **Data Storage:** JSON
+- **Data Visualization:** Plotly
+- **AI Implementation:** Python-based algorithms and logic
+- **Development Environment:** GitHub Codespaces / Visual Studio Code
 
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| Streamlit | User interface |
-| SQLite | Database management |
-| NetworkX | Graph representation and pathway search |
-| Google OR-Tools | Constraint optimization |
-| Pytest | Testing |
-| Git and GitHub | Version control and collaboration |
-
-## 7. System Architecture
-
-The system will follow a modular architecture consisting of:
-
-1. **User Interface:** Collects student information and displays results.
-2. **Input Processing:** Validates and prepares student data.
-3. **AI Reasoning Engine:** Performs career analysis and recommendation tasks.
-4. **Career Knowledge Database:** Stores careers, qualifications, skills, and learning resources.
-5. **Learning Pathway Generator:** Generates suitable sequences of learning activities.
-6. **Results Module:** Displays career recommendations, explanations, skill gaps, and roadmaps.
-
-## 8. Project Evaluation
-
-The system will be evaluated using test student profiles and comparison with a basic keyword-based career recommendation approach.
-
-Evaluation will include:
-
-- Relevance of career recommendations.
-- Correctness of eligibility and constraint checking.
-- Learning pathway validity.
-- A* search performance.
-- Execution time.
-- Comparison between the proposed system and the baseline approach.
-
-Actual test results will be documented after implementation.
-
-## 9. Project Team
-
-**Team Size:** 3 Members
-
-| Member | Responsibility |
-|---|---|
-| Member 1 | Student profiles, database, and user interface |
-| Member 2 | Career recommendation, CSP, and logic engine |
-| Member 3 | A* search, learning roadmaps, and evaluation |
-
-All team members will participate in integration, testing, documentation, and project understanding.
-
-## 10. Project Requirements
-
-- Python 3.10 or later
-- Git
-- Required Python packages listed in `requirements.txt`
-
-Additional installation and execution instructions will be provided as development progresses.
-
-## 11. Project Structure
-
-The planned repository structure is:
+## 6. Project Structure
 
 ```text
-AI-Career-Guidance-System/
+Artificial-Intelligence-Project/
+│
+├── app.py
+│
+├── ai_engine/
+│   ├── __init__.py
+│   ├── knowledge_base.py
+│   ├── recommendation_engine.py
+│   ├── constraints.py
+│   ├── career_rules.py
+│   └── pathway_search.py
+│
+├── data/
+│   ├── careers.json
+│   ├── skills.json
+│   ├── subjects.json
+│   ├── qualification_pathways.json
+│   ├── learning_resources.json
+│   └── sources.json
 │
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── AGENTS.md
 ├── DECISIONS.md
 ├── FLOW.md
 ├── AI_USAGE.md
 ├── CONTRIBUTING.md
-├── REFLECTION.md
-│
-├── app/
-│   ├── main.py
-│   ├── components/
-│   └── pages/
-│
-├── ai_engine/
-│   ├── agent.py
-│   ├── career_recommendation.py
-│   ├── csp_engine.py
-│   ├── astar_search.py
-│   └── knowledge_base.py
-│
-├── database/
-│   ├── database.py
-│   └── schema.sql
-│
-├── data/
-│   ├── careers.json
-│   ├── skills.json
-│   └── learning_resources.json
-│
-├── tests/
-│
-└── docs/
-    ├── architecture.md
-    ├── test_cases.md
-    └── evaluation.md
+└── REFLECTION.md
 ```
 
-The structure may be adjusted as development progresses.
+*The documentation and configuration files listed above will be added as the project is completed.*
 
-## 12. Project Status
+## 7. Installation and Execution
 
-**Current Status:** Planning and initial setup.
+### Prerequisites
 
-The project will be developed incrementally. Each module will be implemented, tested, and integrated before moving towards the final application.
+- Python 3.10 or later.
+- pip package manager.
 
-## 13. Academic Context
+### Installation
 
-**Course:** Introduction to Artificial Intelligence  
-**Project Type:** Complex Computing Problem (CCP)  
+1. Download or clone the project repository.
+2. Open a terminal in the project directory.
+3. Install the project dependencies after setting up `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the Application
+
+Execute:
+
+```bash
+python -m streamlit run app.py
+```
+
+The application will open in a web browser.
+
+## 8. Dataset Overview
+
+The project uses locally stored JSON datasets containing:
+
+- 72 occupations across 18 major career fields.
+- 23 skills.
+- 29 academic subjects.
+- 4 qualification pathways.
+- 13 learning resources.
+- 5 reference organizations.
+
+These datasets provide the information used by the recommendation engine and other AI components.
+
+## 9. Project Limitations
+
+- Career recommendations depend on the quality and coverage of the available datasets.
+- Subject requirements are indicative and should not be treated as official university admission requirements.
+- International qualification and employment requirements vary between countries.
+- Regulated professions may require additional qualifications, licensing or professional registration.
+- Learning resource availability and pricing may change over time.
+
+Students should verify important educational and professional requirements through official sources.
+
+## 10. Future Improvements
+
+- Expand the career database.
+- Add more verified educational and professional resources.
+- Improve recommendation accuracy using evaluation results.
+- Add additional career fields and qualification pathways.
+- Improve the system through feedback from actual users.
+
+## 11. Academic Project Information
+
+**Project Title:** AI-Powered Career Guidance and Personalized Pathway Recommendation System
+
+**Course:** Introduction to Artificial Intelligence
+
 **Institution:** University of Management and Technology (UMT)
+
+**Project Type:** Semester Project
+
+**Team Members:** [Add the names of all three team members]
 
 ---
 
-*This project is developed for academic purposes as part of the Introduction to Artificial Intelligence course.*
