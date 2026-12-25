@@ -1,93 +1,113 @@
 # AGENTS.md
 
-## Project Instructions
+## Project Information
 
-This repository contains the AI-Powered Career Guidance and Personalized Pathway Recommendation System.
+**Project:** AI-Powered Career Guidance and Personalized Pathway Recommendation System
 
-AI coding assistants must follow these instructions when contributing to the project.
+**Course:** Introduction to Artificial Intelligence
 
-## 1. General Rules
+**Institution:** University of Management and Technology (UMT)
 
-- Use Python as the primary programming language.
-- Keep the code simple, readable, and modular.
-- Avoid unnecessary complexity.
-- Do not add features outside the agreed project scope without discussion.
-- Explain important implementation decisions.
-- Ensure that all code can be understood by the student team.
+## 1. Project Purpose
 
-## 2. Project Architecture
+This project is designed to provide personalized career guidance to intermediate and university students.
 
-Keep different responsibilities in separate modules:
+The application evaluates student profiles and recommends suitable career options using different Artificial Intelligence techniques.
 
-- `app/` — User interface and application pages.
-- `ai_engine/` — AI algorithms and reasoning components.
-- `database/` — Database connection and schema.
-- `data/` — Career, skill, and learning-resource data.
-- `tests/` — Automated tests.
-- `docs/` — Technical documentation and evaluation.
+## 2. Project Structure
 
-Do not put the entire application in a single Python file.
+```text
+project/
+│
+├── app.py
+├── ai_engine/
+└── data/
+```
 
-## 3. AI Implementation Requirements
+### Main Components
 
-The system must implement these AI concepts as working components:
+- `app.py`: Main Streamlit application and user interface.
+- `ai_engine/`: Contains the Python implementations of the AI algorithms.
+- `data/`: Contains JSON datasets used by the application.
 
-1. Intelligent Agents and PEAS.
-2. Constraint Satisfaction Problems (CSP).
-3. A* Search Algorithm.
-4. Logic and Knowledge Representation.
+## 3. AI Engine Modules
 
-Do not simply describe these algorithms in documentation. They must be used by the actual application.
+The AI engine is divided into separate modules:
 
-## 4. Coding Standards
+- `knowledge_base.py`: Loads and provides access to career and educational datasets.
+- `recommendation_engine.py`: Calculates weighted career matching scores.
+- `constraints.py`: Implements constraint-based career selection using backtracking.
+- `career_rules.py`: Applies IF–THEN rules to evaluate career suitability.
+- `pathway_search.py`: Uses A* search to generate skill development pathways.
 
-- Use meaningful variable and function names.
-- Add comments where logic may be difficult to understand.
-- Use functions to avoid unnecessary code repetition.
-- Handle invalid or missing user input.
-- Keep database operations separate from recommendation logic.
-- Avoid hardcoding values that should come from the database or data files.
+## 4. Development Guidelines
 
-## 5. Testing
+When modifying the project:
 
-- Test each module before integrating it.
-- Include normal, invalid, and edge-case inputs.
-- Fix errors before adding further features.
-- Do not claim that a feature works unless it has been tested.
+1. Keep the user interface and AI logic separate.
+2. Use Python for AI implementations.
+3. Keep datasets in JSON format.
+4. Avoid duplicating existing functionality.
+5. Use meaningful variable and function names.
+6. Keep functions focused on specific tasks.
+7. Handle missing or invalid data safely.
+8. Preserve existing application functionality when making changes.
 
-## 6. AI-Assisted Development
+## 5. AI Implementation Guidelines
 
-When using an AI coding assistant:
+### Weighted Recommendation Engine
 
-- Understand the code before accepting it.
-- Review generated code for errors and unnecessary complexity.
-- Record significant prompts, decisions, corrections, and limitations in `AI_USAGE.md`.
-- Do not accept generated code blindly.
-- Never include passwords, API keys, or private credentials in the repository.
+Use the established weights:
 
-## 7. Git and Collaboration
+- Skills: 35%
+- Interests: 30%
+- Academic subjects: 20%
+- Education: 10%
+- Work style: 5%
 
-- Use meaningful commit messages.
-- Do not create artificial commits just to increase the commit count.
-- Keep changes focused on specific features or fixes.
-- Test code before committing.
-- Coordinate changes with other team members.
+### Constraint Satisfaction
 
-## 8. Important Restrictions
+The CSP implementation should respect the selected filters and constraints, using backtracking to generate a valid shortlist.
 
-- Do not fabricate career information, qualifications, or evaluation results.
-- Keep recommendations explainable.
-- Clearly distinguish eligibility requirements from personal preferences.
-- Do not present recommendations as guaranteed career outcomes.
-- Use appropriate and safe data sources.
+### Rule-Based System
 
-## 9. Development Approach
+Career rules should use understandable IF–THEN conditions and provide explanations for their results.
 
-Follow this sequence:
+### A* Pathway Search
 
-1. Understand the requirements.
-2. Design the module.
-3. Implement the functionality.
-4. Test the implementation.
-5. Review and document the work.
-6. Commit the changes to GitHub.
+The pathway algorithm should consider skill prerequisites and search for a suitable sequence of skill development steps.
+
+## 6. Dataset Guidelines
+
+- Store structured information in JSON files.
+- Maintain consistent field names and data types.
+- Avoid unnecessary duplicate records.
+- Keep career descriptions and requirements understandable.
+- Distinguish indicative guidance from officially verified requirements.
+- Keep source references where applicable.
+
+## 7. Testing Guidelines
+
+Changes should be checked for:
+
+- Correct dataset loading.
+- Valid student profile handling.
+- Correct career recommendation results.
+- Proper constraint handling.
+- Rule evaluation.
+- Valid skill pathway generation.
+- Successful application startup.
+
+## 8. Running the Application
+
+Run the following command from the project directory:
+
+```bash
+python -m streamlit run app.py
+```
+
+The application uses Streamlit and opens in a web browser.
+
+## 9. General Rule
+
+All project changes should support the main objective: providing understandable, personalized and explainable career guidance through Artificial Intelligence.
