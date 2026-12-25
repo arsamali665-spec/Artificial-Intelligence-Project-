@@ -1,0 +1,176 @@
+[
+  {
+    "id": "S001",
+    "name": "Accounting",
+    "category": "Business",
+    "description": "Academic or practical subject relevant to accounting."
+  },
+  {
+    "id": "S002",
+    "name": "Agriculture",
+    "category": "Agriculture",
+    "description": "Academic or practical subject relevant to agriculture."
+  },
+  {
+    "id": "S003",
+    "name": "Art and Design",
+    "category": "Arts",
+    "description": "Academic or practical subject relevant to art and design."
+  },
+  {
+    "id": "S004",
+    "name": "Biology",
+    "category": "STEM",
+    "description": "Academic or practical subject relevant to biology."
+  },
+  {
+    "id": "S005",
+    "name": "Business Studies",
+    "category": "Business",
+    "description": "Academic or practical subject relevant to business studies."
+  },
+  {
+    "id": "S006",
+    "name": "Chemistry",
+    "category": "STEM",
+    "description": "Academic or practical subject relevant to chemistry."
+  },
+  {
+    "id": "S007",
+    "name": "Civics",
+    "category": "Humanities",
+    "description": "Academic or practical subject relevant to civics."
+  },
+  {
+    "id": "S008",
+    "name": "Computer Science",
+    "category": "Technology",
+    "description": "Academic or practical subject relevant to computer science."
+  },
+  {
+    "id": "S009",
+    "name": "Economics",
+    "category": "Social Sciences",
+    "description": "Academic or practical subject relevant to economics."
+  },
+  {
+    "id": "S010",
+    "name": "Education",
+    "category": "Education",
+    "description": "Academic or practical subject relevant to education."
+  },
+  {
+    "id": "S011",
+    "name": "English",
+    "category": "Languages",
+    "description": "Academic or practical subject relevant to english."
+  },
+  {
+    "id": "S012",
+    "name": "Food and Nutrition",
+    "category": "Vocational",
+    "description": "Academic or practical subject relevant to food and nutrition."
+  },
+  {
+    "id": "S013",
+    "name": "Geography",
+    "category": "Humanities",
+    "description": "Academic or practical subject relevant to geography."
+  },
+  {
+    "id": "S014",
+    "name": "Health Education",
+    "category": "Health",
+    "description": "Academic or practical subject relevant to health education."
+  },
+  {
+    "id": "S015",
+    "name": "History",
+    "category": "Humanities",
+    "description": "Academic or practical subject relevant to history."
+  },
+  {
+    "id": "S016",
+    "name": "Hospitality Studies",
+    "category": "Vocational",
+    "description": "Academic or practical subject relevant to hospitality studies."
+  },
+  {
+    "id": "S017",
+    "name": "Mathematics",
+    "category": "STEM",
+    "description": "Academic or practical subject relevant to mathematics."
+  },
+  {
+    "id": "S018",
+    "name": "Media Studies",
+    "category": "Arts",
+    "description": "Academic or practical subject relevant to media studies."
+  },
+  {
+    "id": "S019",
+    "name": "Physical Education",
+    "category": "Sports",
+    "description": "Academic or practical subject relevant to physical education."
+  },
+  {
+    "id": "S020",
+    "name": "Physics",
+    "category": "STEM",
+    "description": "Academic or practical subject relevant to physics."
+  },
+  {
+    "id": "S021",
+    "name": "Political Science",
+    "category": "Social Sciences",
+    "description": "Academic or practical subject relevant to political science."
+  },
+  {
+    "id": "S022",
+    "name": "Psychology",
+    "category": "Social Sciences",
+    "description": "Academic or practical subject relevant to psychology."
+  },
+  {
+    "id": "S023",
+    "name": "Relevant Subject",
+    "category": "General",
+    "description": "The main academic subject related to the university teaching specialization."
+  },
+  {
+    "id": "S024",
+    "name": "Research Methods",
+    "category": "Academic Skills",
+    "description": "Methods used to plan, conduct and evaluate academic research."
+  },
+  {
+    "id": "S025",
+    "name": "Science",
+    "category": "General",
+    "description": "Academic or practical subject relevant to science."
+  },
+  {
+    "id": "S026",
+    "name": "Sociology",
+    "category": "Social Sciences",
+    "description": "Academic or practical subject relevant to sociology."
+  },
+  {
+    "id": "S027",
+    "name": "Statistics",
+    "category": "STEM",
+    "description": "Academic or practical subject relevant to statistics."
+  },
+  {
+    "id": "S028",
+    "name": "Technical Education",
+    "category": "Vocational",
+    "description": "Academic or practical subject relevant to technical education."
+  },
+  {
+    "id": "S029",
+    "name": "Textiles",
+    "category": "Arts",
+    "description": "Academic or practical subject relevant to textiles."
+  }
+]

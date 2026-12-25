@@ -1,0 +1,115 @@
+{
+  "dataset_name": "Qualification Pathways Reference",
+  "version": "1.0",
+  "purpose": "General education pathway reference for the career guidance system.",
+  "important_note": "These are broad pathway descriptions, not admission guarantees or official eligibility rules. Specific subject combinations, equivalence requirements, entry tests, grades, accreditation, and professional registration must be checked with the relevant institution or authority.",
+  "pathways": [
+    {
+      "id": "PK_INTERMEDIATE",
+      "country_scope": "Pakistan",
+      "student_stage": "Intermediate",
+      "route_name": "Intermediate-level study",
+      "common_qualifications": [
+        "FSc Pre-Medical",
+        "FSc Pre-Engineering",
+        "ICS",
+        "ICom",
+        "FA",
+        "DAE",
+        "A Levels (with applicable equivalence where required)"
+      ],
+      "description": "Students usually complete an intermediate or equivalent qualification before applying to undergraduate programmes.",
+      "career_matching_guidance": "Use the student's subjects and the target career's indicative subject requirements to identify potentially relevant undergraduate routes. Do not treat this list as a complete or guaranteed eligibility rule.",
+      "requirements_to_verify": [
+        "Required subject combination",
+        "Minimum marks or grades",
+        "Entry test requirements",
+        "Board or qualification equivalence",
+        "University-specific admission criteria"
+      ],
+      "verification_status": "general_guidance_only",
+      "official_check_required": true
+    },
+    {
+      "id": "PK_UNIVERSITY",
+      "country_scope": "Pakistan",
+      "student_stage": "University",
+      "route_name": "Undergraduate and further study",
+      "common_qualifications": [
+        "Associate degree",
+        "Bachelor's degree",
+        "Professional degree",
+        "Postgraduate qualification"
+      ],
+      "description": "Students may progress through undergraduate and postgraduate study depending on the occupation and the programme's admission rules.",
+      "career_matching_guidance": "Compare the student's current qualification and completed subjects with the target programme's published prerequisites. Check recognition and accreditation where relevant.",
+      "requirements_to_verify": [
+        "Programme entry requirements",
+        "Recognition of the institution and qualification",
+        "Accreditation for regulated programmes",
+        "Required postgraduate study or supervised training",
+        "Professional registration or licensing"
+      ],
+      "verification_status": "general_guidance_only",
+      "official_check_required": true
+    },
+    {
+      "id": "INTL_INTERMEDIATE",
+      "country_scope": "International (country-specific)",
+      "student_stage": "Intermediate",
+      "route_name": "Secondary or pre-university qualification",
+      "common_qualifications": [
+        "A Levels",
+        "International Baccalaureate Diploma",
+        "High school diploma",
+        "National upper-secondary qualification",
+        "Other recognised country-specific equivalent"
+      ],
+      "description": "Students generally complete a recognised secondary or pre-university qualification before applying to undergraduate programmes. Qualification names and equivalence rules differ by country.",
+      "career_matching_guidance": "Ask for the destination country and qualification board before assessing eligibility. Compare subjects and grades against the chosen institution's official requirements.",
+      "requirements_to_verify": [
+        "Destination-country qualification recognition",
+        "Subject prerequisites",
+        "Grade or score requirements",
+        "English-language or other language requirements",
+        "Institution-specific admission rules"
+      ],
+      "verification_status": "country_and_institution_required",
+      "official_check_required": true
+    },
+    {
+      "id": "INTL_UNIVERSITY",
+      "country_scope": "International (country-specific)",
+      "student_stage": "University",
+      "route_name": "Higher education and professional progression",
+      "common_qualifications": [
+        "Bachelor's degree",
+        "Master's degree",
+        "Doctoral degree",
+        "Country-specific professional qualification"
+      ],
+      "description": "Higher-education routes and professional requirements differ across countries, occupations, and institutions.",
+      "career_matching_guidance": "Require the destination country and target institution before presenting a specific route. For regulated occupations, separately verify recognition, supervised practice, examinations, and licensing with the relevant authority.",
+      "requirements_to_verify": [
+        "Degree recognition and equivalence",
+        "Programme prerequisites",
+        "Professional accreditation",
+        "Supervised practice or internship",
+        "Licensing or registration rules"
+      ],
+      "verification_status": "country_and_authority_required",
+      "official_check_required": true
+    }
+  ],
+  "regulated_career_rule": {
+    "applies_when": "A career record has regulated_profession set to true.",
+    "system_behavior": "Do not mark the user as professionally eligible based only on a general education pathway. Show a verification warning and require the relevant country's official regulator or licensing authority to be checked.",
+    "verification_status": "must_be_verified"
+  },
+  "data_policy": {
+    "country_selection_required_for_specific_advice": true,
+    "institution_selection_required_for_admission_advice": true,
+    "do_not_assume_international_rules_are_universal": true,
+    "do_not_present_indicative_subjects_as_official_prerequisites": true
+  }
+}

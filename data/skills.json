@@ -1,0 +1,198 @@
+[
+  {
+    "id": "analytical_thinking",
+    "name": "Analytical Thinking",
+    "description": "Breaking information into parts to understand patterns and relationships.",
+    "prerequisites": [
+      "logical_thinking"
+    ],
+    "category": "General"
+  },
+  {
+    "id": "attention_to_detail",
+    "name": "Attention to Detail",
+    "description": "Noticing and checking small but important details.",
+    "prerequisites": [],
+    "category": "General"
+  },
+  {
+    "id": "communication",
+    "name": "Communication",
+    "description": "Sharing information clearly through speaking, writing and listening.",
+    "prerequisites": [],
+    "category": "Communication"
+  },
+  {
+    "id": "creativity",
+    "name": "Creativity",
+    "description": "Generating original ideas and approaches.",
+    "prerequisites": [],
+    "category": "Creative"
+  },
+  {
+    "id": "critical_thinking",
+    "name": "Critical Thinking",
+    "description": "Evaluating claims, evidence and assumptions before reaching conclusions.",
+    "prerequisites": [
+      "logical_thinking"
+    ],
+    "category": "General"
+  },
+  {
+    "id": "design_skills",
+    "name": "Design Skills",
+    "description": "Developing visual or functional designs for a purpose and audience.",
+    "prerequisites": [
+      "creativity"
+    ],
+    "category": "Creative"
+  },
+  {
+    "id": "discipline",
+    "name": "Discipline",
+    "description": "Maintaining consistent effort and following a planned routine.",
+    "prerequisites": [],
+    "category": "Personal"
+  },
+  {
+    "id": "empathy",
+    "name": "Empathy",
+    "description": "Understanding other people's experiences and responding appropriately.",
+    "prerequisites": [
+      "communication"
+    ],
+    "category": "Interpersonal"
+  },
+  {
+    "id": "leadership",
+    "name": "Leadership",
+    "description": "Guiding people and coordinating work toward objectives.",
+    "prerequisites": [
+      "communication",
+      "teamwork"
+    ],
+    "category": "Management"
+  },
+  {
+    "id": "logical_thinking",
+    "name": "Logical Thinking",
+    "description": "Using structured reasoning to reach valid conclusions.",
+    "prerequisites": [],
+    "category": "General"
+  },
+  {
+    "id": "mathematics",
+    "name": "Mathematics",
+    "description": "Applying mathematical concepts and quantitative reasoning.",
+    "prerequisites": [
+      "logical_thinking"
+    ],
+    "category": "Academic"
+  },
+  {
+    "id": "mechanical_knowledge",
+    "name": "Mechanical Knowledge",
+    "description": "Understanding machines, mechanical systems and their operation.",
+    "prerequisites": [
+      "technical_skills"
+    ],
+    "category": "Technical"
+  },
+  {
+    "id": "networking",
+    "name": "Networking",
+    "description": "Understanding and working with computer networks and their components.",
+    "prerequisites": [
+      "technical_skills"
+    ],
+    "category": "Technology"
+  },
+  {
+    "id": "organization",
+    "name": "Organization",
+    "description": "Planning tasks, resources and time systematically.",
+    "prerequisites": [],
+    "category": "General"
+  },
+  {
+    "id": "problem_solving",
+    "name": "Problem Solving",
+    "description": "Identifying problems and developing effective solutions.",
+    "prerequisites": [
+      "critical_thinking"
+    ],
+    "category": "General"
+  },
+  {
+    "id": "programming",
+    "name": "Programming",
+    "description": "Writing instructions in programming languages to build software.",
+    "prerequisites": [
+      "logical_thinking"
+    ],
+    "category": "Technology"
+  },
+  {
+    "id": "research",
+    "name": "Research",
+    "description": "Finding, evaluating and using evidence to answer questions.",
+    "prerequisites": [
+      "analytical_thinking"
+    ],
+    "category": "General"
+  },
+  {
+    "id": "scientific_knowledge",
+    "name": "Scientific Knowledge",
+    "description": "Understanding and applying scientific concepts and methods.",
+    "prerequisites": [
+      "critical_thinking"
+    ],
+    "category": "Academic"
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "description": "Collecting, analyzing and interpreting quantitative data.",
+    "prerequisites": [
+      "mathematics"
+    ],
+    "category": "Academic"
+  },
+  {
+    "id": "teaching",
+    "name": "Teaching",
+    "description": "Explaining concepts and supporting other people's learning.",
+    "prerequisites": [
+      "communication"
+    ],
+    "category": "Education"
+  },
+  {
+    "id": "teamwork",
+    "name": "Teamwork",
+    "description": "Working constructively with others toward shared goals.",
+    "prerequisites": [
+      "communication"
+    ],
+    "category": "Interpersonal"
+  },
+  {
+    "id": "technical_skills",
+    "name": "Technical Skills",
+    "description": "Using tools, equipment or technical procedures in a specific field.",
+    "prerequisites": [
+      "problem_solving"
+    ],
+    "category": "Technical"
+  },
+  {
+    "id": "writing",
+    "name": "Writing",
+    "description": "Communicating information clearly in written form.",
+    "prerequisites": [
+      "communication"
+    ],
+    "category": "Communication"
+  }
+]

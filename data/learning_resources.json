@@ -1,0 +1,273 @@
+{
+  "dataset_name": "Learning Resources",
+  "version": "1.0",
+  "purpose": "Starter list of learning resources that can be matched to career fields and skill gaps.",
+  "important_note": "Resources are suggestions, not guaranteed endorsements or complete career pathways. Check current availability, cost, prerequisites, course content, and recognition before recommending a specific course.",
+  "resources": [
+    {
+      "id": "LR_KHAN_MATH",
+      "name": "Khan Academy",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "career_fields": [
+        "Engineering",
+        "Finance and Accounting",
+        "Natural Sciences",
+        "Information Technology"
+      ],
+      "skill_ids": [
+        "mathematics",
+        "statistics",
+        "logical_thinking"
+      ],
+      "level": "Beginner to intermediate",
+      "cost": "Free",
+      "type": "Online lessons and practice",
+      "notes": "Useful for foundational mathematics, statistics, and science topics. Check course coverage before assigning it to a specific career."
+    },
+    {
+      "id": "LR_FREECODECAMP",
+      "name": "freeCodeCamp",
+      "provider": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/",
+      "career_fields": [
+        "Information Technology"
+      ],
+      "skill_ids": [
+        "programming",
+        "problem_solving",
+        "technical_skills"
+      ],
+      "level": "Beginner to intermediate",
+      "cost": "Free",
+      "type": "Interactive programming curriculum",
+      "notes": "Primarily supports web development and programming fundamentals; it is not a complete pathway for every IT occupation."
+    },
+    {
+      "id": "LR_MICROSOFT_LEARN",
+      "name": "Microsoft Learn",
+      "provider": "Microsoft",
+      "url": "https://learn.microsoft.com/training/",
+      "career_fields": [
+        "Information Technology",
+        "Business and Management",
+        "Finance and Accounting"
+      ],
+      "skill_ids": [
+        "programming",
+        "technical_skills",
+        "analytical_thinking"
+      ],
+      "level": "Beginner to advanced",
+      "cost": "Free learning content; some exams or services may cost money",
+      "type": "Guided technical learning paths",
+      "notes": "Useful for Microsoft technologies, cloud, data, and productivity tools. Match the selected module to the learner's target skill."
+    },
+    {
+      "id": "LR_GOOGLE_SKILLS",
+      "name": "Google Skills",
+      "provider": "Google",
+      "url": "https://www.skills.google/",
+      "career_fields": [
+        "Information Technology",
+        "Business and Management",
+        "Media and Communication"
+      ],
+      "skill_ids": [
+        "technical_skills",
+        "analytical_thinking",
+        "problem_solving"
+      ],
+      "level": "Beginner to advanced",
+      "cost": "Free and paid learning options may be available",
+      "type": "Online courses and hands-on labs",
+      "notes": "Includes technology and data-related learning. Availability and pricing can vary by course."
+    },
+    {
+      "id": "LR_OPENSTAX",
+      "name": "OpenStax",
+      "provider": "OpenStax",
+      "url": "https://openstax.org/subjects",
+      "career_fields": [
+        "Medical and Healthcare",
+        "Natural Sciences",
+        "Engineering",
+        "Business and Management"
+      ],
+      "skill_ids": [
+        "scientific_knowledge",
+        "mathematics",
+        "analytical_thinking"
+      ],
+      "level": "Beginner to intermediate",
+      "cost": "Free textbooks",
+      "type": "Open educational textbooks",
+      "notes": "Provides textbooks in several academic subjects. It does not replace accredited teaching, clinical training, or professional qualifications."
+    },
+    {
+      "id": "LR_OER_COMMONS",
+      "name": "OER Commons",
+      "provider": "Institute for the Study of Knowledge Management in Education",
+      "url": "https://www.oercommons.org/",
+      "career_fields": [
+        "Education",
+        "Social Sciences",
+        "Natural Sciences",
+        "Arts and Creative Design"
+      ],
+      "skill_ids": [
+        "research",
+        "teaching",
+        "writing"
+      ],
+      "level": "Varies by resource",
+      "cost": "Many resources are free",
+      "type": "Open educational resource library",
+      "notes": "Search by subject and level; quality and licensing vary by individual resource."
+    },
+    {
+      "id": "LR_AUTODESK",
+      "name": "Autodesk Learning",
+      "provider": "Autodesk",
+      "url": "https://www.autodesk.com/learn",
+      "career_fields": [
+        "Architecture and Construction",
+        "Engineering",
+        "Arts and Creative Design"
+      ],
+      "skill_ids": [
+        "design_skills",
+        "technical_skills",
+        "problem_solving"
+      ],
+      "level": "Beginner to advanced",
+      "cost": "Free learning content; software access may have conditions or costs",
+      "type": "Software tutorials and learning content",
+      "notes": "Relevant to selected design, CAD, and engineering tools. Software skills alone do not qualify someone as a licensed professional."
+    },
+    {
+      "id": "LR_CANVA_DESIGN",
+      "name": "Canva Design School",
+      "provider": "Canva",
+      "url": "https://www.canva.com/designschool/",
+      "career_fields": [
+        "Arts and Creative Design",
+        "Media and Communication",
+        "Business and Management"
+      ],
+      "skill_ids": [
+        "design_skills",
+        "creativity",
+        "communication"
+      ],
+      "level": "Beginner to intermediate",
+      "cost": "Free learning content; some Canva features may be paid",
+      "type": "Design tutorials and learning content",
+      "notes": "Useful for introductory visual communication and design practice, not a substitute for a full design education."
+    },
+    {
+      "id": "LR_COURSERA",
+      "name": "Coursera",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/",
+      "career_fields": [
+        "Information Technology",
+        "Business and Management",
+        "Finance and Accounting",
+        "Social Sciences",
+        "Education"
+      ],
+      "skill_ids": [
+        "analytical_thinking",
+        "research",
+        "communication",
+        "technical_skills"
+      ],
+      "level": "Varies by course",
+      "cost": "Free audit options and paid options vary by course",
+      "type": "Online courses and professional certificates",
+      "notes": "Check each course's current price, access conditions, prerequisites, and certificate terms."
+    },
+    {
+      "id": "LR_EDX",
+      "name": "edX",
+      "provider": "edX",
+      "url": "https://www.edx.org/",
+      "career_fields": [
+        "Engineering",
+        "Natural Sciences",
+        "Business and Management",
+        "Education",
+        "Information Technology"
+      ],
+      "skill_ids": [
+        "mathematics",
+        "scientific_knowledge",
+        "research",
+        "analytical_thinking"
+      ],
+      "level": "Varies by course",
+      "cost": "Free audit options and paid options vary by course",
+      "type": "University and professional online courses",
+      "notes": "Course access, assessment, and verified certificates depend on the individual course."
+    },
+    {
+      "id": "LR_LINKEDIN_LEARNING",
+      "name": "LinkedIn Learning",
+      "provider": "LinkedIn",
+      "url": "https://www.linkedin.com/learning/",
+      "career_fields": [
+        "Business and Management",
+        "Media and Communication",
+        "Finance and Accounting",
+        "Education"
+      ],
+      "skill_ids": [
+        "communication",
+        "leadership",
+        "teamwork",
+        "writing"
+      ],
+      "level": "Beginner to advanced",
+      "cost": "Subscription or eligible institutional access",
+      "type": "Professional skills video courses",
+      "notes": "Check subscription availability and course relevance before recommending."
+    },
+    {
+      "id": "LR_DIGITAL_LEARN",
+      "name": "DigiSkills.pk",
+      "provider": "Virtual University of Pakistan",
+      "url": "https://digiskills.pk/",
+      "career_fields": [
+        "Information Technology",
+        "Business and Management",
+        "Media and Communication",
+        "Arts and Creative Design"
+      ],
+      "skill_ids": [
+        "technical_skills",
+        "communication",
+        "design_skills",
+        "entrepreneurship"
+      ],
+      "level": "Beginner to intermediate",
+      "cost": "Check current batch and enrollment information",
+      "type": "Pakistan-focused online skills training",
+      "notes": "Course offerings and enrollment windows can change. Verify the current batch details on the official site."
+    },
+    {
+      "id": "LR_HEC",
+      "name": "Higher Education Commission Pakistan",
+      "provider": "Higher Education Commission Pakistan",
+      "url": "https://www.hec.gov.pk/",
+      "career_fields": [
+        "All fields"
+      ],
+      "skill_ids": [],
+      "level": "Reference for higher education",
+      "cost": "Free information",
+      "type": "Official higher-education information",
+      "notes": "Use to check relevant higher-education policies, recognised institutions, and qualification information. It is not a general course platform."
+    }
+  ]
+}

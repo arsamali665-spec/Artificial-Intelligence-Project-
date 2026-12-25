@@ -1,0 +1,2013 @@
+[
+  {
+    "id": "C001",
+    "name": "Software Engineer",
+    "field": "Information Technology",
+    "description": "Develops and maintains software.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Computer Science",
+      "Mathematics"
+    ],
+    "required_skills": [
+      "programming",
+      "problem_solving",
+      "logical_thinking"
+    ],
+    "interests": [
+      "Technology",
+      "Problem Solving"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C002",
+    "name": "Data Scientist",
+    "field": "Information Technology",
+    "description": "Uses statistics and computing to analyze data.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Statistics",
+      "Computer Science"
+    ],
+    "required_skills": [
+      "programming",
+      "mathematics",
+      "analytical_thinking",
+      "research"
+    ],
+    "interests": [
+      "Technology",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C003",
+    "name": "Cybersecurity Analyst",
+    "field": "Information Technology",
+    "description": "Protects systems and networks from security threats.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Computer Science",
+      "Mathematics"
+    ],
+    "required_skills": [
+      "networking",
+      "problem_solving",
+      "logical_thinking",
+      "attention_to_detail"
+    ],
+    "interests": [
+      "Technology",
+      "Investigation"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C004",
+    "name": "AI Engineer",
+    "field": "Information Technology",
+    "description": "Builds artificial intelligence and machine-learning applications.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Computer Science",
+      "Statistics"
+    ],
+    "required_skills": [
+      "programming",
+      "mathematics",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Technology",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C005",
+    "name": "Civil Engineer",
+    "field": "Engineering",
+    "description": "Designs infrastructure such as roads, bridges and buildings.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Chemistry"
+    ],
+    "required_skills": [
+      "mathematics",
+      "problem_solving",
+      "technical_skills",
+      "teamwork"
+    ],
+    "interests": [
+      "Engineering",
+      "Construction"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C006",
+    "name": "Electrical Engineer",
+    "field": "Engineering",
+    "description": "Designs electrical equipment, circuits and power systems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Computer Science"
+    ],
+    "required_skills": [
+      "mathematics",
+      "technical_skills",
+      "problem_solving"
+    ],
+    "interests": [
+      "Engineering",
+      "Technology"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C007",
+    "name": "Mechanical Engineer",
+    "field": "Engineering",
+    "description": "Designs machines and mechanical systems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Chemistry"
+    ],
+    "required_skills": [
+      "mathematics",
+      "technical_skills",
+      "problem_solving",
+      "creativity"
+    ],
+    "interests": [
+      "Engineering",
+      "Machines"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C008",
+    "name": "Chemical Engineer",
+    "field": "Engineering",
+    "description": "Applies engineering and chemistry to industrial processes.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Chemistry",
+      "Physics"
+    ],
+    "required_skills": [
+      "mathematics",
+      "scientific_knowledge",
+      "problem_solving"
+    ],
+    "interests": [
+      "Engineering",
+      "Science"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C009",
+    "name": "Medical Doctor",
+    "field": "Medical and Healthcare",
+    "description": "Diagnoses illnesses and treats patients.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Physics"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "communication",
+      "empathy",
+      "critical_thinking"
+    ],
+    "interests": [
+      "Healthcare",
+      "Science"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C010",
+    "name": "Registered Nurse",
+    "field": "Medical and Healthcare",
+    "description": "Provides patient care and supports medical treatment.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "English"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "communication",
+      "empathy",
+      "teamwork"
+    ],
+    "interests": [
+      "Healthcare",
+      "Helping People"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C011",
+    "name": "Pharmacist",
+    "field": "Medical and Healthcare",
+    "description": "Advises on medicines and their safe use.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Physics"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "attention_to_detail",
+      "communication"
+    ],
+    "interests": [
+      "Healthcare",
+      "Science"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C012",
+    "name": "Physiotherapist",
+    "field": "Medical and Healthcare",
+    "description": "Helps people improve movement after injury or illness.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Physics",
+      "Physical Education"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "communication",
+      "empathy"
+    ],
+    "interests": [
+      "Healthcare",
+      "Sports"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C013",
+    "name": "Business Manager",
+    "field": "Business and Management",
+    "description": "Coordinates people and operations to meet organizational goals.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "Mathematics",
+      "English"
+    ],
+    "required_skills": [
+      "leadership",
+      "communication",
+      "organization"
+    ],
+    "interests": [
+      "Business",
+      "Leadership"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C014",
+    "name": "Marketing Manager",
+    "field": "Business and Management",
+    "description": "Plans campaigns to promote products and services.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "English",
+      "Mathematics"
+    ],
+    "required_skills": [
+      "communication",
+      "creativity",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Business",
+      "Creativity"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C015",
+    "name": "Human Resources Specialist",
+    "field": "Business and Management",
+    "description": "Supports recruitment and employee development.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "English",
+      "Psychology"
+    ],
+    "required_skills": [
+      "communication",
+      "organization",
+      "empathy"
+    ],
+    "interests": [
+      "Business",
+      "Helping People"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C016",
+    "name": "Entrepreneur",
+    "field": "Business and Management",
+    "description": "Creates and develops a business.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "Mathematics",
+      "Economics"
+    ],
+    "required_skills": [
+      "creativity",
+      "leadership",
+      "problem_solving"
+    ],
+    "interests": [
+      "Business",
+      "Innovation"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C017",
+    "name": "Accountant",
+    "field": "Finance and Accounting",
+    "description": "Prepares and examines financial records.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Accounting",
+      "Mathematics",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "mathematics",
+      "attention_to_detail",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Finance",
+      "Numbers"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C018",
+    "name": "Financial Analyst",
+    "field": "Finance and Accounting",
+    "description": "Evaluates financial information for decision-making.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Accounting",
+      "Economics"
+    ],
+    "required_skills": [
+      "mathematics",
+      "analytical_thinking",
+      "research"
+    ],
+    "interests": [
+      "Finance",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C019",
+    "name": "Auditor",
+    "field": "Finance and Accounting",
+    "description": "Examines financial records for accuracy and compliance.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Accounting",
+      "Mathematics",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "attention_to_detail",
+      "analytical_thinking",
+      "research"
+    ],
+    "interests": [
+      "Finance",
+      "Investigation"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C020",
+    "name": "Actuary",
+    "field": "Finance and Accounting",
+    "description": "Uses mathematics and statistics to assess risk.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Statistics",
+      "Economics"
+    ],
+    "required_skills": [
+      "mathematics",
+      "statistics",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Finance",
+      "Mathematics"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C021",
+    "name": "Fashion Designer",
+    "field": "Arts and Creative Design",
+    "description": "Creates clothing, accessories and fashion collections.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Art and Design",
+      "Textiles",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "creativity",
+      "design_skills",
+      "technical_skills"
+    ],
+    "interests": [
+      "Fashion",
+      "Art",
+      "Creativity"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C022",
+    "name": "Graphic Designer",
+    "field": "Arts and Creative Design",
+    "description": "Creates visual communication for digital media and print.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Art and Design",
+      "Computer Science",
+      "English"
+    ],
+    "required_skills": [
+      "creativity",
+      "design_skills",
+      "communication"
+    ],
+    "interests": [
+      "Art",
+      "Design"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C023",
+    "name": "Interior Designer",
+    "field": "Arts and Creative Design",
+    "description": "Plans functional and visually appealing indoor spaces.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Art and Design",
+      "Mathematics",
+      "Technical Education"
+    ],
+    "required_skills": [
+      "creativity",
+      "design_skills",
+      "communication"
+    ],
+    "interests": [
+      "Design",
+      "Architecture"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C024",
+    "name": "Photographer",
+    "field": "Arts and Creative Design",
+    "description": "Creates photographs for commercial, artistic or documentary purposes.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Art and Design",
+      "Media Studies",
+      "English"
+    ],
+    "required_skills": [
+      "creativity",
+      "technical_skills",
+      "attention_to_detail"
+    ],
+    "interests": [
+      "Art",
+      "Visual Storytelling"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C025",
+    "name": "School Teacher",
+    "field": "Education",
+    "description": "Teaches academic subjects and supports student learning.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "Mathematics",
+      "Education"
+    ],
+    "required_skills": [
+      "teaching",
+      "communication",
+      "organization"
+    ],
+    "interests": [
+      "Education",
+      "Helping People"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C026",
+    "name": "University Lecturer",
+    "field": "Education",
+    "description": "Teaches higher-education courses and may conduct research.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Relevant Subject",
+      "English",
+      "Research Methods"
+    ],
+    "required_skills": [
+      "teaching",
+      "research",
+      "communication"
+    ],
+    "interests": [
+      "Education",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C027",
+    "name": "Educational Counselor",
+    "field": "Education",
+    "description": "Helps students make informed academic decisions.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Psychology",
+      "Education",
+      "English"
+    ],
+    "required_skills": [
+      "communication",
+      "empathy",
+      "organization"
+    ],
+    "interests": [
+      "Education",
+      "Psychology"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C028",
+    "name": "Special Education Teacher",
+    "field": "Education",
+    "description": "Supports students with diverse educational needs.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Education",
+      "Psychology",
+      "English"
+    ],
+    "required_skills": [
+      "teaching",
+      "empathy",
+      "communication"
+    ],
+    "interests": [
+      "Education",
+      "Helping People"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C029",
+    "name": "Lawyer",
+    "field": "Law and Legal Studies",
+    "description": "Advises clients and represents them in legal matters.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "Civics",
+      "History"
+    ],
+    "required_skills": [
+      "communication",
+      "research",
+      "critical_thinking"
+    ],
+    "interests": [
+      "Law",
+      "Justice"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C030",
+    "name": "Legal Researcher",
+    "field": "Law and Legal Studies",
+    "description": "Studies legislation and judgments to support legal work.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "History",
+      "Civics"
+    ],
+    "required_skills": [
+      "research",
+      "critical_thinking",
+      "writing"
+    ],
+    "interests": [
+      "Law",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C031",
+    "name": "Legal Compliance Officer",
+    "field": "Law and Legal Studies",
+    "description": "Helps organizations follow laws and regulations.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "English",
+      "Civics"
+    ],
+    "required_skills": [
+      "research",
+      "attention_to_detail",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Law",
+      "Business"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C032",
+    "name": "Mediator",
+    "field": "Law and Legal Studies",
+    "description": "Helps parties work toward resolving disputes.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "Civics",
+      "Psychology"
+    ],
+    "required_skills": [
+      "communication",
+      "empathy",
+      "problem_solving"
+    ],
+    "interests": [
+      "Law",
+      "Negotiation"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C033",
+    "name": "Journalist",
+    "field": "Media and Communication",
+    "description": "Investigates and reports news and events.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "Media Studies",
+      "History"
+    ],
+    "required_skills": [
+      "writing",
+      "communication",
+      "research"
+    ],
+    "interests": [
+      "Media",
+      "Current Affairs"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C034",
+    "name": "Public Relations Specialist",
+    "field": "Media and Communication",
+    "description": "Manages communication between organizations and audiences.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "Media Studies",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "communication",
+      "writing",
+      "creativity"
+    ],
+    "interests": [
+      "Media",
+      "Business"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C035",
+    "name": "Film Director",
+    "field": "Media and Communication",
+    "description": "Guides creative and practical film production.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Media Studies",
+      "Art and Design",
+      "English"
+    ],
+    "required_skills": [
+      "creativity",
+      "communication",
+      "leadership"
+    ],
+    "interests": [
+      "Film",
+      "Storytelling"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C036",
+    "name": "Content Creator",
+    "field": "Media and Communication",
+    "description": "Produces digital content for online audiences.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "English",
+      "Media Studies",
+      "Art and Design"
+    ],
+    "required_skills": [
+      "creativity",
+      "communication",
+      "writing"
+    ],
+    "interests": [
+      "Media",
+      "Storytelling"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C037",
+    "name": "Psychologist",
+    "field": "Social Sciences",
+    "description": "Studies behavior and mental processes.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Psychology",
+      "Biology",
+      "Statistics"
+    ],
+    "required_skills": [
+      "empathy",
+      "research",
+      "communication"
+    ],
+    "interests": [
+      "Psychology",
+      "Helping People"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C038",
+    "name": "Sociologist",
+    "field": "Social Sciences",
+    "description": "Studies societies and patterns of human behavior.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Sociology",
+      "Statistics",
+      "History"
+    ],
+    "required_skills": [
+      "research",
+      "analytical_thinking",
+      "writing"
+    ],
+    "interests": [
+      "Society",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C039",
+    "name": "Political Scientist",
+    "field": "Social Sciences",
+    "description": "Studies political systems and public policy.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Political Science",
+      "History",
+      "English"
+    ],
+    "required_skills": [
+      "research",
+      "critical_thinking",
+      "writing"
+    ],
+    "interests": [
+      "Politics",
+      "Society"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C040",
+    "name": "Economist",
+    "field": "Social Sciences",
+    "description": "Studies resource allocation and economic activity.",
+    "responsibilities": [],
+    "education_levels": [
+      "University"
+    ],
+    "subjects": [
+      "Economics",
+      "Mathematics",
+      "Statistics"
+    ],
+    "required_skills": [
+      "mathematics",
+      "analytical_thinking",
+      "research"
+    ],
+    "interests": [
+      "Economics",
+      "Research"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C041",
+    "name": "Biologist",
+    "field": "Natural Sciences",
+    "description": "Studies living organisms and biological processes.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Mathematics"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "research",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Science",
+      "Nature"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C042",
+    "name": "Environmental Scientist",
+    "field": "Natural Sciences",
+    "description": "Studies environmental conditions and problems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Geography"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "research",
+      "problem_solving"
+    ],
+    "interests": [
+      "Environment",
+      "Science"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C043",
+    "name": "Chemist",
+    "field": "Natural Sciences",
+    "description": "Studies substances, reactions and material properties.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Chemistry",
+      "Mathematics",
+      "Physics"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "attention_to_detail",
+      "research"
+    ],
+    "interests": [
+      "Science",
+      "Experiments"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C044",
+    "name": "Physicist",
+    "field": "Natural Sciences",
+    "description": "Studies matter, energy and physical laws.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Physics",
+      "Mathematics",
+      "Computer Science"
+    ],
+    "required_skills": [
+      "mathematics",
+      "scientific_knowledge",
+      "research"
+    ],
+    "interests": [
+      "Science",
+      "Mathematics"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C045",
+    "name": "Electrician",
+    "field": "Skilled Trades and Technical Careers",
+    "description": "Installs and repairs electrical wiring and equipment.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Vocational Training"
+    ],
+    "subjects": [
+      "Physics",
+      "Mathematics",
+      "Technical Education"
+    ],
+    "required_skills": [
+      "technical_skills",
+      "problem_solving",
+      "attention_to_detail"
+    ],
+    "interests": [
+      "Practical Work",
+      "Technology"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C046",
+    "name": "Automotive Technician",
+    "field": "Skilled Trades and Technical Careers",
+    "description": "Maintains and repairs vehicles and their systems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Vocational Training"
+    ],
+    "subjects": [
+      "Physics",
+      "Mathematics",
+      "Technical Education"
+    ],
+    "required_skills": [
+      "technical_skills",
+      "problem_solving",
+      "mechanical_knowledge"
+    ],
+    "interests": [
+      "Vehicles",
+      "Practical Work"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C047",
+    "name": "Plumber",
+    "field": "Skilled Trades and Technical Careers",
+    "description": "Installs and repairs water and drainage systems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Vocational Training"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Technical Education",
+      "Physics"
+    ],
+    "required_skills": [
+      "technical_skills",
+      "problem_solving",
+      "attention_to_detail"
+    ],
+    "interests": [
+      "Practical Work",
+      "Construction"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C048",
+    "name": "HVAC Technician",
+    "field": "Skilled Trades and Technical Careers",
+    "description": "Installs and maintains heating and cooling systems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Vocational Training"
+    ],
+    "subjects": [
+      "Physics",
+      "Mathematics",
+      "Technical Education"
+    ],
+    "required_skills": [
+      "technical_skills",
+      "problem_solving",
+      "mechanical_knowledge"
+    ],
+    "interests": [
+      "Practical Work",
+      "Technology"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C049",
+    "name": "Agricultural Scientist",
+    "field": "Agriculture and Veterinary",
+    "description": "Studies crops, soil and farming methods.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Agriculture"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "research",
+      "analytical_thinking"
+    ],
+    "interests": [
+      "Agriculture",
+      "Nature"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C050",
+    "name": "Veterinarian",
+    "field": "Agriculture and Veterinary",
+    "description": "Diagnoses and treats animal health conditions.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Physics"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "empathy",
+      "communication"
+    ],
+    "interests": [
+      "Animals",
+      "Healthcare"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C051",
+    "name": "Farm Manager",
+    "field": "Agriculture and Veterinary",
+    "description": "Coordinates farm operations and resources.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Agriculture",
+      "Biology",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "organization",
+      "leadership",
+      "problem_solving"
+    ],
+    "interests": [
+      "Agriculture",
+      "Business"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C052",
+    "name": "Horticulturist",
+    "field": "Agriculture and Veterinary",
+    "description": "Cultivates and manages plants and landscapes.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Agriculture"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "creativity",
+      "technical_skills"
+    ],
+    "interests": [
+      "Plants",
+      "Nature"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C053",
+    "name": "Hotel Manager",
+    "field": "Hospitality and Tourism",
+    "description": "Oversees hotel operations and guest services.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "English",
+      "Hospitality Studies"
+    ],
+    "required_skills": [
+      "leadership",
+      "communication",
+      "organization"
+    ],
+    "interests": [
+      "Hospitality",
+      "Business"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C054",
+    "name": "Chef",
+    "field": "Hospitality and Tourism",
+    "description": "Plans menus and prepares food in professional kitchens.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Vocational Training"
+    ],
+    "subjects": [
+      "Food and Nutrition",
+      "Business Studies",
+      "Technical Education"
+    ],
+    "required_skills": [
+      "creativity",
+      "organization",
+      "teamwork"
+    ],
+    "interests": [
+      "Cooking",
+      "Hospitality"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C055",
+    "name": "Travel Consultant",
+    "field": "Hospitality and Tourism",
+    "description": "Helps customers plan travel and itineraries.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Geography",
+      "English",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "communication",
+      "organization",
+      "problem_solving"
+    ],
+    "interests": [
+      "Travel",
+      "Helping People"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C056",
+    "name": "Event Manager",
+    "field": "Hospitality and Tourism",
+    "description": "Plans and coordinates events, suppliers and schedules.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Business Studies",
+      "English",
+      "Media Studies"
+    ],
+    "required_skills": [
+      "organization",
+      "communication",
+      "leadership"
+    ],
+    "interests": [
+      "Events",
+      "Planning"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C057",
+    "name": "Professional Athlete",
+    "field": "Sports and Fitness",
+    "description": "Trains and competes in organized sport.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Physical Education",
+      "Biology",
+      "Psychology"
+    ],
+    "required_skills": [
+      "teamwork",
+      "discipline",
+      "technical_skills"
+    ],
+    "interests": [
+      "Sports",
+      "Competition"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C058",
+    "name": "Sports Coach",
+    "field": "Sports and Fitness",
+    "description": "Trains athletes and develops sporting performance.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Physical Education",
+      "Biology",
+      "Psychology"
+    ],
+    "required_skills": [
+      "communication",
+      "leadership",
+      "teamwork"
+    ],
+    "interests": [
+      "Sports",
+      "Teaching"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C059",
+    "name": "Fitness Trainer",
+    "field": "Sports and Fitness",
+    "description": "Guides clients in exercise and fitness activities.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Physical Education",
+      "Biology",
+      "Health Education"
+    ],
+    "required_skills": [
+      "communication",
+      "teaching",
+      "empathy"
+    ],
+    "interests": [
+      "Fitness",
+      "Health"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C060",
+    "name": "Sports Physiotherapist",
+    "field": "Sports and Fitness",
+    "description": "Supports injury prevention and rehabilitation in athletes.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Biology",
+      "Physics",
+      "Physical Education"
+    ],
+    "required_skills": [
+      "scientific_knowledge",
+      "empathy",
+      "communication"
+    ],
+    "interests": [
+      "Sports",
+      "Healthcare"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C061",
+    "name": "Architect",
+    "field": "Architecture and Construction",
+    "description": "Plans and designs buildings and spaces.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Art and Design"
+    ],
+    "required_skills": [
+      "creativity",
+      "design_skills",
+      "mathematics"
+    ],
+    "interests": [
+      "Design",
+      "Construction"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C062",
+    "name": "Interior Architect",
+    "field": "Architecture and Construction",
+    "description": "Plans interior spaces and building systems.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Art and Design",
+      "Mathematics",
+      "Technical Education"
+    ],
+    "required_skills": [
+      "creativity",
+      "design_skills",
+      "technical_skills"
+    ],
+    "interests": [
+      "Design",
+      "Architecture"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C063",
+    "name": "Quantity Surveyor",
+    "field": "Architecture and Construction",
+    "description": "Estimates and manages construction project costs.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Business Studies",
+      "Physics"
+    ],
+    "required_skills": [
+      "mathematics",
+      "analytical_thinking",
+      "attention_to_detail"
+    ],
+    "interests": [
+      "Construction",
+      "Planning"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C064",
+    "name": "Construction Manager",
+    "field": "Architecture and Construction",
+    "description": "Coordinates construction projects, teams and budgets.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Business Studies"
+    ],
+    "required_skills": [
+      "leadership",
+      "organization",
+      "problem_solving"
+    ],
+    "interests": [
+      "Construction",
+      "Leadership"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C065",
+    "name": "Civil Servant",
+    "field": "Public Service and Security",
+    "description": "Works in public administration and government services.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Civics",
+      "English",
+      "History"
+    ],
+    "required_skills": [
+      "communication",
+      "research",
+      "organization"
+    ],
+    "interests": [
+      "Public Service",
+      "Society"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C066",
+    "name": "Police Officer",
+    "field": "Public Service and Security",
+    "description": "Supports public safety and law enforcement.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Civics",
+      "English",
+      "Physical Education"
+    ],
+    "required_skills": [
+      "communication",
+      "problem_solving",
+      "teamwork"
+    ],
+    "interests": [
+      "Public Service",
+      "Investigation"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C067",
+    "name": "Diplomat",
+    "field": "Public Service and Security",
+    "description": "Represents a country and supports international relations.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Political Science",
+      "History",
+      "English"
+    ],
+    "required_skills": [
+      "communication",
+      "research",
+      "critical_thinking"
+    ],
+    "interests": [
+      "International Relations",
+      "Politics"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C068",
+    "name": "Emergency Management Specialist",
+    "field": "Public Service and Security",
+    "description": "Plans preparedness and responses to emergencies.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Geography",
+      "Science",
+      "Civics"
+    ],
+    "required_skills": [
+      "organization",
+      "leadership",
+      "problem_solving"
+    ],
+    "interests": [
+      "Public Service",
+      "Planning"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C069",
+    "name": "Commercial Pilot",
+    "field": "Aviation and Transportation",
+    "description": "Operates aircraft after required training and licensing.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Specialized Training"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "English"
+    ],
+    "required_skills": [
+      "technical_skills",
+      "problem_solving",
+      "attention_to_detail"
+    ],
+    "interests": [
+      "Aviation",
+      "Travel"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C070",
+    "name": "Air Traffic Controller",
+    "field": "Aviation and Transportation",
+    "description": "Coordinates aircraft movement and air traffic.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "Specialized Training"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "English"
+    ],
+    "required_skills": [
+      "attention_to_detail",
+      "communication",
+      "logical_thinking"
+    ],
+    "interests": [
+      "Aviation",
+      "Technology"
+    ],
+    "work_styles": [],
+    "regulated_profession": true,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C071",
+    "name": "Logistics Manager",
+    "field": "Aviation and Transportation",
+    "description": "Plans movement, storage and distribution of goods.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Business Studies",
+      "Geography"
+    ],
+    "required_skills": [
+      "organization",
+      "analytical_thinking",
+      "problem_solving"
+    ],
+    "interests": [
+      "Transportation",
+      "Business"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  },
+  {
+    "id": "C072",
+    "name": "Supply Chain Analyst",
+    "field": "Aviation and Transportation",
+    "description": "Analyzes supply chain data and operations.",
+    "responsibilities": [],
+    "education_levels": [
+      "Intermediate",
+      "University"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Business Studies",
+      "Statistics"
+    ],
+    "required_skills": [
+      "analytical_thinking",
+      "mathematics",
+      "research"
+    ],
+    "interests": [
+      "Business",
+      "Planning"
+    ],
+    "work_styles": [],
+    "regulated_profession": false,
+    "qualification_note": "Indicative profile only. Verify current admission, accreditation and licensing requirements with the relevant authority in the destination country."
+  }
+]

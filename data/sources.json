@@ -1,0 +1,121 @@
+{
+  "dataset_name": "Project Data Sources",
+  "version": "1.0",
+  "created_date": "2026-12-25",
+  "purpose": "Record authoritative reference sources and explain how they should be used and what their limitations are.",
+  "important_note": "Listing a source does not mean the project's current career, skill, or qualification records have already been copied from or fully validated against it. Source-to-record mapping and periodic verification are future data-maintenance tasks.",
+  "sources": [
+    {
+      "id": "SRC_ONET",
+      "name": "O*NET Resource Center – Database",
+      "organization": "National Center for O*NET Development / U.S. Department of Labor",
+      "url": "https://www.onetcenter.org/database.html",
+      "geographic_scope": "United States occupational information",
+      "use_in_project": [
+        "Reference for occupational skills, knowledge, abilities, interests, work styles, tasks, and education/training descriptors",
+        "Compare the project's manually prepared occupation profiles with a structured occupational database"
+      ],
+      "limitations": [
+        "U.S.-focused occupational data; do not treat its education or licensing details as Pakistan requirements",
+        "The project's current career records are not automatically imported from O*NET"
+      ],
+      "source_type": "Official occupational database",
+      "verification_status": "source_identified_data_mapping_not_yet_completed"
+    },
+    {
+      "id": "SRC_ESCO",
+      "name": "European Skills, Competences, Qualifications and Occupations (ESCO)",
+      "organization": "European Commission",
+      "url": "https://esco.ec.europa.eu/en/about-esco/what-esco",
+      "geographic_scope": "European Union labour market and education/training context",
+      "use_in_project": [
+        "Reference for occupation and skill terminology",
+        "Explore relationships between occupations and skills for future dataset refinement"
+      ],
+      "limitations": [
+        "ESCO is designed for the European labour market; it is not a universal qualification or licensing authority",
+        "Do not use European occupational descriptions as proof of Pakistan-specific requirements"
+      ],
+      "source_type": "Official occupational and skills classification",
+      "verification_status": "source_identified_data_mapping_not_yet_completed"
+    },
+    {
+      "id": "SRC_HEC_PQR",
+      "name": "Pakistan Qualification Register",
+      "organization": "Higher Education Commission Pakistan",
+      "url": "https://www.hec.gov.pk/english/services/universities/pqr/Pages/default.aspx",
+      "geographic_scope": "Pakistan",
+      "use_in_project": [
+        "Reference when checking recognised higher qualifications and higher-education providers in Pakistan",
+        "Support verification warnings for university-level pathways"
+      ],
+      "limitations": [
+        "Does not establish admission eligibility for every programme",
+        "Check the register and relevant institution directly before presenting a qualification as recognised"
+      ],
+      "source_type": "Official qualification register",
+      "verification_status": "source_identified_live_lookup_not_implemented"
+    },
+    {
+      "id": "SRC_PEC",
+      "name": "Pakistan Engineering Council – Accreditation",
+      "organization": "Pakistan Engineering Council",
+      "url": "https://www.pec.org.pk/accredition/",
+      "geographic_scope": "Pakistan",
+      "use_in_project": [
+        "Reference for checking accreditation information relevant to engineering education programmes",
+        "Support warnings that engineering programme recognition and professional requirements need verification"
+      ],
+      "limitations": [
+        "Accreditation can depend on programme, institution, campus, and intake/batch",
+        "A general career profile must not imply that every engineering degree or programme is accredited"
+      ],
+      "source_type": "Official professional accreditation information",
+      "verification_status": "source_identified_live_lookup_not_implemented"
+    },
+    {
+      "id": "SRC_PMDC",
+      "name": "Pakistan Medical and Dental Council – Laws, Regulations and Admissions",
+      "organization": "Pakistan Medical and Dental Council",
+      "url": "https://www.pmdc.pk/Publication/LawsAndRegulations",
+      "geographic_scope": "Pakistan",
+      "use_in_project": [
+        "Reference for current medical and dental education admission rules, recognised institutions, registration, and licensing information",
+        "Support regulated-profession warnings for medical and dental careers"
+      ],
+      "limitations": [
+        "Rules and notifications can change; check the current PM&DC publication before showing specific admission or licensing requirements",
+        "Do not infer professional eligibility from an academic subject match alone"
+      ],
+      "source_type": "Official professional regulator",
+      "verification_status": "source_identified_live_lookup_not_implemented"
+    }
+  ],
+  "dataset_source_map": {
+    "careers.json": [
+      "SRC_ONET",
+      "SRC_ESCO"
+    ],
+    "skills.json": [
+      "SRC_ONET",
+      "SRC_ESCO"
+    ],
+    "subjects.json": [
+      "SRC_ONET",
+      "SRC_ESCO"
+    ],
+    "qualification_pathways.json": [
+      "SRC_HEC_PQR",
+      "SRC_PEC",
+      "SRC_PMDC"
+    ],
+    "learning_resources.json": [],
+    "note": "The first three mappings are reference sources for future validation and refinement, not proof that every current record is directly sourced from them. Learning-resource entries link to their respective providers' official websites."
+  },
+  "maintenance_rules": [
+    "Record the date when a specific requirement is checked.",
+    "Use the relevant country's official regulator or education authority for regulated professions.",
+    "Do not treat international occupational classifications as country-specific admission or licensing rules.",
+    "If a requirement cannot be verified, show it as requiring official confirmation rather than guessing."
+  ]
+}
