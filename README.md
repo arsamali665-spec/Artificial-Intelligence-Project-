@@ -177,9 +177,9 @@ Students should verify important educational and professional requirements throu
 
 **Project Type:** Semester Project
 
-**Team Members:** Muhammad Arsam Arif id:F2023376239
-                  Meekal
-                  shehreyar
+**Team Members:** -Muhammad Arsam Arif id:F2023376239
+                  -Meekal
+                  -shehreyar
 
 ---
 
