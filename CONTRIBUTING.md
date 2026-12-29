@@ -22,9 +22,9 @@ Assign responsibilities according to the work each member actually performs. Thi
 
 | Work area | Assigned member |
 |---|---|
-| Streamlit interface and integration | [Team member name] |
-| AI algorithms and testing | [Team member name] |
-| Knowledge-base data and documentation | [Team member name] |
+| Streamlit interface and integration | [Muhammad Arsam Arif] |
+| AI algorithms and testing | [Shehryar] |
+| Knowledge-base data and documentation | [Meekal] |
 
 All three members should contribute meaningful work and understand the complete system. Update this table if responsibilities are shared or change during development.
 
