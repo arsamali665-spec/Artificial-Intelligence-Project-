@@ -97,11 +97,10 @@ def recommend_careers(profile, top_n=5):
     # The weights add up to 100. Education is a soft matching signal here;
     # official admission requirements are checked separately.
     weights = {
-        "skills": 35,
-        "interests": 30,
-        "subjects": 20,
-        "education": 10,
-        "work_style": 5,
+        "skills": 36.84,
+        "interests": 31.58,
+        "subjects": 21.05,
+        "education": 10.53,
     }
 
     results = []
