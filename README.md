@@ -8,6 +8,14 @@ The system analyzes a student's interests, skills, academic subjects, education 
 
 The project covers career opportunities in Pakistan as well as international career pathways.
 
+## Team Members
+
+| Name | Student ID |
+|---|---|
+| Muhammad Arsam Arif | F2023376239 |
+| Meekal Asif | F2024376309 |
+| Malik Muhammad Shehryar | F2024376531 |
+
 ## 2. Project Objectives
 
 - Help students identify career options that match their personal profiles.
@@ -173,9 +181,13 @@ Students should verify important educational and professional requirements throu
 
 **Project Type:** Semester Project
 
-**Team Members:** -Muhammad Arsam Arif id:F2023376239
-                  -Meekal Asif id:F2024376309
-                  -Malik Muhammad Shehryar id:F2024376531
+## Team Members
+
+| Name | Student ID |
+|---|---|
+| Muhammad Arsam Arif | F2023376239 |
+| Meekal Asif | F2024376309 |
+| Malik Muhammad Shehryar | F2024376531 |
 
 ---
 
