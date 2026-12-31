@@ -4,123 +4,130 @@
 
 **Project:** AI-Powered Career Guidance and Personalized Pathway Recommendation System  
 **Course:** Introduction to Artificial Intelligence  
-**Institution:** University of Management and Technology (UMT)  
-**Team members:** Muhammad Arsam Arif, Meekal, and Shehryar
+**Institution:** University of Management and Technology (UMT)
+
+**Team Members:**
+- Muhammad Arsam Arif — F2023376239
+- Meekal Asif — F2024376309
+- Malik Muhammad Shehryar — F2024376531
 
 ---
 
 ## 1. Project Purpose
 
-Briefly describe the problem the project was intended to address and why the team selected it.
+The purpose of this project was to develop an AI-powered career guidance system that helps students explore suitable career options based on their education, academic subjects, skills, and interests.
 
-**Team response:**  
-[Explain the career-guidance problem, the intended users, and the reason for selecting this project.]
+Students often find it difficult to decide which career field to pursue because they may not have enough information about different occupations or the skills and qualifications required for them. We selected this project to address that problem by providing career recommendations and personalized skill-development pathways through one application.
+
+The system covers multiple career fields, including technology, engineering, medicine, business, design, education, and other professional areas.
 
 ## 2. What We Learned
 
-Describe the knowledge and skills gained while planning and developing the system. Use examples from the work actually completed.
+During the development of this project, we learned how different AI concepts can be combined to solve a practical problem.
 
-Possible areas to reflect on:
-- Structuring career, skill, subject, and learning-resource data in JSON.
-- Connecting a Streamlit interface to Python modules.
-- Building a weighted profile-matching recommendation method.
-- Using constraint satisfaction to create a shortlist under selection limits.
-- Applying IF–THEN rules to explain career alignment.
-- Using A* search to create a skill-development pathway.
+Some important areas of learning included:
 
-**Team response:**  
-[Describe what the team learned. Include specific examples rather than simply listing technologies.]
+- Organizing career, skill, subject, and learning-resource information using JSON datasets.
+- Connecting a Streamlit interface with separate Python modules.
+- Using weighted profile matching to compare a student's profile with career requirements.
+- Applying constraint satisfaction to select a shortlist of recommendations while following selection limits.
+- Using IF–THEN rules to provide explanations about career alignment.
+- Applying A* search to generate skill-development pathways based on missing skills and their prerequisites.
+
+We also learned the importance of separating the user interface, knowledge base, and AI logic so that different parts of the application can be maintained independently.
 
 ## 3. Design Choices and Trade-offs
 
-Reflect on the main design decisions and what was gained or sacrificed.
-
 | Design choice | Reason for choosing it | Trade-off or limitation |
 |---|---|---|
-| Streamlit interface | [Add the team's reason] | [Add a relevant limitation] |
-| JSON knowledge base | [Add the team's reason] | [Add a relevant limitation] |
-| Weighted recommendation matching | [Add the team's reason] | [Add a relevant limitation] |
-| Multiple AI techniques | [Add the team's reason] | [Add a relevant limitation] |
+| Streamlit interface | Allows us to develop an interactive application using Python. | Provides less frontend customization than a fully custom web framework. |
+| JSON knowledge base | Makes career and skill information easy to organize and update. | Requires manual maintenance and validation as the dataset grows. |
+| Weighted recommendation matching | Allows different profile factors to contribute differently to career scores. | The selected weights may not represent every student's preferences accurately. |
+| Constraint satisfaction | Helps produce a diverse shortlist while respecting selection limits. | Strict constraints can reduce the number of recommendations available. |
+| A* search | Provides a structured way to find a pathway toward required career skills. | Results depend on the accuracy and completeness of skill prerequisites. |
 
 ## 4. Challenges Faced
 
-Record the real problems encountered during development and how the team addressed them.
+The project required coordination between the application interface, knowledge-base data, and AI components.
 
-| Challenge encountered | How we addressed it | What we learned |
-|---|---|---|
-| [Actual challenge 1] | [Action taken] | [Learning] |
-| [Actual challenge 2] | [Action taken] | [Learning] |
-| [Actual challenge 3] | [Action taken] | [Learning] |
+One important development consideration was keeping the different modules connected correctly so that the information entered through the assessment could be used by the recommendation and pathway components.
 
-Do not include challenges that the team did not actually experience.
+Another consideration was organizing career information consistently. Since the system covers many different occupations, the career, skill, and subject identifiers need to match across the JSON datasets.
+
+The project also required us to consider how recommendations should be selected when multiple careers have similar scores or when selection constraints limit the available options.
 
 ## 5. Evaluation and Testing Reflection
 
-Describe the tests and checks that were actually performed. Include evidence where available, such as test results, screenshots, example inputs, or observed outputs.
+The application was checked during development to identify errors and verify that its main components could work together.
 
-**What we tested:**  
-[Describe the real test cases or manual checks performed.]
+The testing documentation records the checks performed on the project and their reported outcomes.
 
-**What worked as expected:**  
-[Add observations supported by the tests.]
+The main areas considered during testing included:
 
-**What needs improvement:**  
-[Record issues, unexpected results, or areas that were not tested.]
+- Loading the knowledge-base datasets.
+- Running the career assessment.
+- Generating career recommendations.
+- Applying shortlist constraints.
+- Displaying career-alignment explanations.
+- Comparing existing and required skills.
+- Generating skill-development pathways.
+- Displaying relevant learning resources.
 
-Do not report the system as fully tested unless the relevant tests were run.
+A formal quantitative comparison against a baseline recommendation system and a measured evaluation of recommendation accuracy are not documented as completed. These would be useful additions to a future evaluation.
 
 ## 6. Limitations We Recognized
 
-The current system has limitations that should be considered when interpreting its recommendations:
+The current system has several limitations:
 
 - Career recommendations depend on the completeness and accuracy of the available knowledge-base data.
-- Subject and qualification information is guidance, not a substitute for checking official admission requirements.
+- Subject and qualification information is guidance and does not replace checking official admission requirements.
 - Education matching is a soft matching factor and does not establish formal eligibility.
-- The skills analysis compares selected skill IDs; it does not independently measure proficiency or verify qualifications.
+- Skills analysis compares selected skill IDs; it does not independently measure proficiency or verify qualifications.
 - Career rules provide basic explanations and do not represent a professional career assessment.
 - Learning-resource availability, prices, and requirements may change.
-- The current profile and reminder controls should not be described as connected external services unless that functionality is implemented.
+- The system's recommendations are intended as guidance and should not be treated as guaranteed career outcomes.
 
-**Additional limitations observed by the team:**  
-[Add limitations discovered during development or testing.]
-
-## 7. Individual Team Reflections
-
-Each member should complete their own section. Describe actual work and personal learning; do not copy the same response for all members.
+## 7. Individual Team Contributions
 
 ### Muhammad Arsam Arif
+**Student ID:** F2023376239
 
-- **Work completed:** Designed and developed the application's frontend, including the Streamlit interface and user-facing pages.
-- **Most important learning:** [Describe one specific thing learned.]
-- **Difficulty faced:** [Describe a real difficulty and how it was handled.]
+**Contribution:** Frontend development and Streamlit interface.
 
-### Meekal
+Worked on the user-facing application, including the interface structure, navigation, assessment pages, and presentation of career recommendations and related information.
 
-- **Work completed:** Prepared the project documentation.
-- **Most important learning:** [Describe one specific thing learned.]
-- **Difficulty faced:** [Describe a real difficulty and how it was handled.]
+### Meekal Asif
+**Student ID:** F2024376309
 
-### Shehryar
+**Contribution:** Project documentation.
 
-- **Work completed:** Developed the AI algorithms used by the system.
-- **Most important learning:** [Describe one specific thing learned.]
-- **Difficulty faced:** [Describe a real difficulty and how it was handled.]
+Worked on preparing and organizing the project documentation, including explanations of the system, its design, implementation, and supporting material.
+
+### Malik Muhammad Shehryar
+**Student ID:** F2024376531
+
+**Contribution:** AI algorithm development.
+
+Worked on the AI algorithms that support career recommendations, constraint-based selection, career rules, and skill-pathway generation.
 
 ## 8. Improvements for a Future Version
 
-List improvements that would be useful but are not currently part of the implemented system.
+Several improvements could make the system more useful and reliable:
 
-Examples to consider:
-- Expanding and validating the career knowledge base with more authoritative sources.
+- Expanding the career knowledge base using more authoritative and regularly updated sources.
 - Adding more detailed qualification and admission requirements for different countries.
-- Evaluating recommendation quality with a defined dataset and measurable criteria.
-- Adding user feedback so recommendations can be reviewed and improved.
+- Evaluating recommendation quality using a defined dataset and measurable criteria.
+- Adding user feedback to help review and improve recommendations.
 - Measuring skill proficiency instead of relying only on selected skill IDs.
-- Connecting reminders or saved profiles to persistent storage or external services.
+- Adding persistent user profiles and functional reminders.
+- Improving the explanation of why particular careers receive higher recommendation scores.
 
-**Team priorities:**  
-[Choose the improvements the team considers most important and explain why.]
+## 9. Overall Reflection
+
+This project gave us an opportunity to apply artificial intelligence concepts to a practical problem rather than studying them only in theory. We combined multiple AI techniques in one application and connected them with a user interface and a structured knowledge base.
+
+The development process also demonstrated the importance of data organization, modular programming, testing, and documentation. Although the current system has limitations, it provides a foundation that can be expanded with more accurate career information and further evaluation.
 
 ---
 
-*Complete this document using the team's actual development experience, testing evidence, and individual contributions. Remove the instructions and example prompts before final submission.*
+*This reflection describes the implemented project, its known limitations, and the team's assigned contributions.*
