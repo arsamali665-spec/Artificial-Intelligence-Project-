@@ -45,10 +45,11 @@ The recommendation engine compares a student's profile with career requirements 
 
 | Factor | Weight |
 |---|---:|
-| Skills | 36.84% |
-| Interests | 31.58% |
-| Academic Subjects | 21.05% |
-| Education | 10.53% |
+| Skills | 35% |
+| Interests | 30% |
+| Academic Subjects | 20% |
+| Education | 10% |
+| Work Style | 5% |
 
 The system calculates matching scores to rank career recommendations. Education is treated as a soft matching factor rather than an absolute restriction.
 
