@@ -98,16 +98,26 @@ Changes should be checked for:
 - Valid skill pathway generation.
 - Successful application startup.
 
-## 8. Running the Application
+## 8. Installation and Execution
 
-Run the following command from the project directory:
+### Prerequisites
 
-```bash
-python -m streamlit run app.py
-```
+No Python installation or additional packages are required to run the Windows application.
 
-The application uses Streamlit and opens in a web browser.
+### Download and Run the Application
 
-## 9. General Rule
+1. Open the project's GitHub repository.
+2. Go to the **Releases** section.
+3. Download the Windows application ZIP file from the latest release.
+4. Extract the downloaded ZIP file to a folder on your computer.
+5. Open the extracted folder and locate `CareerGuidance.exe`.
+6. Double-click `CareerGuidance.exe` to start the application.
+7. Wait for the application to start. A terminal window will remain open while the application is running.
+8. Open your web browser and enter the following address:
 
-All project changes should support the main objective: providing understandable, personalized and explainable career guidance through Artificial Intelligence.
+   `http://localhost:8501`
+
+The Career Guidance application will then open in your browser.
+
+**Important:** Keep the application running in the terminal window while using the website. Closing that window will stop the application.
+
