@@ -113,28 +113,24 @@ Artificial-Intelligence-Project/
 
 ### Prerequisites
 
-- Python 3.10 or later.
-- pip package manager.
+No Python installation or additional packages are required to run the Windows application.
 
-### Installation
+### Download and Run the Application
 
-1. Download or clone the project repository.
-2. Open a terminal in the project directory.
-3. Install the project dependencies after setting up `requirements.txt`:
+1. Open the project's GitHub repository.
+2. Go to the **Releases** section.
+3. Download the Windows application ZIP file from the latest release.
+4. Extract the downloaded ZIP file to a folder on your computer.
+5. Open the extracted folder and locate `CareerGuidance.exe`.
+6. Double-click `CareerGuidance.exe` to start the application.
+7. Wait for the application to start. A terminal window will remain open while the application is running.
+8. Open your web browser and enter the following address:
 
-```bash
-pip install -r requirements.txt
-```
+   `http://localhost:8501`
 
-### Run the Application
+The Career Guidance application will then open in your browser.
 
-Execute:
-
-```bash
-python -m streamlit run app.py
-```
-
-The application will open in a web browser.
+**Important:** Keep the application running in the terminal window while using the website. Closing that window will stop the application.
 
 ## 8. Dataset Overview
 
@@ -147,7 +143,7 @@ The project uses locally stored JSON datasets containing:
 - 13 learning resources.
 - 5 reference organizations.
 
-These datasets provide the information used by the recommendation engine and other AI components.
+These datasets are bundled with the application and provide the information used by the recommendation engine and other AI components.
 
 ## 9. Project Limitations
 
